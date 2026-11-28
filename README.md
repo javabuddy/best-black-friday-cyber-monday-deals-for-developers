@@ -38,6 +38,7 @@ A curated list of the best learning platforms, developer tools, interview prep r
 | Software Architecture | Top Developer Academy (iSAQB® CPSA-F) | 20% OFF | [Top Developer Academy](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited) |
 | AI Engineering | Towards AI Academy (Code: `BLACKFRIDAY`) | 40% OFF | [Towards AI Academy](https://academy.towardsai.net/bundles/get-it-all?ref=af681e) |
 | System Design & AI | Coding Gopher | 40% OFF | [Coding Gopher](https://codinggopher.com/?ref=javarevisited) |
+| AI Tools | Screenpipe — searchable screen & audio memory, skills and workflows for AI agents | 20% OFF first year of annual plans | [Screenpipe](https://screenpipe.com/black-friday?utm_source=github&utm_medium=deal-list&utm_campaign=black_friday_2026&utm_content=javabuddy) |
 
 ---
 
@@ -125,6 +126,9 @@ Why join: End-to-end AI engineering curriculum covering LLMs, RAG, fine-tuning, 
 
 ### 27. **[Coding Gopher — 40% OFF](https://codinggopher.com/?ref=javarevisited)**
 Why join: Fast-paced, visual courses on system design and AI engineering.
+
+### 28. **[Screenpipe Annual Plan — 20% OFF](https://screenpipe.com/black-friday?utm_source=github&utm_medium=deal-list&utm_campaign=black_friday_2026&utm_content=javabuddy-detail)**
+Local screen and audio capture turned into searchable memory, reusable skills and workflows for Claude, Codex, Cursor and teams (macOS, Windows, Linux). Basic $250 → $200, Business $500 → $400/seat for the first year; no code needed (ends Nov 30, 2026).
 
 
 ---
