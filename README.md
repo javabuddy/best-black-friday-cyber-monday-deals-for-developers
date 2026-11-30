@@ -38,6 +38,7 @@ A curated list of the best learning platforms, developer tools, interview prep r
 | Software Architecture | Top Developer Academy (iSAQB® CPSA-F) | 20% OFF | [Top Developer Academy](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited) |
 | AI Engineering | Towards AI Academy (Code: `BLACKFRIDAY`) | 40% OFF | [Towards AI Academy](https://academy.towardsai.net/bundles/get-it-all?ref=af681e) |
 | System Design & AI | Coding Gopher | 40% OFF | [Coding Gopher](https://codinggopher.com/?ref=javarevisited) |
+| Developer Tools | Toplify Lifetime | $89.99 → $49.99 USD with `BLKFR2026` (Nov 15–Dec 1, 2026) | [Toplify](https://toplify.app/) |
 
 ---
 
