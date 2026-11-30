@@ -38,6 +38,7 @@ A curated list of the best learning platforms, developer tools, interview prep r
 | Software Architecture | Top Developer Academy (iSAQB® CPSA-F) | 20% OFF | [Top Developer Academy](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited) |
 | AI Engineering | Towards AI Academy (Code: `BLACKFRIDAY`) | 40% OFF | [Towards AI Academy](https://academy.towardsai.net/bundles/get-it-all?ref=af681e) |
 | System Design & AI | Coding Gopher | 40% OFF | [Coding Gopher](https://codinggopher.com/?ref=javarevisited) |
+| Developer Tools | HOL Guard (Code: `PROTECT-YOUR-AGENT`) | 30% OFF | [HOL Guard](https://hol.org/guard) |
 
 ---
 
@@ -125,6 +126,9 @@ Why join: End-to-end AI engineering curriculum covering LLMs, RAG, fine-tuning, 
 
 ### 27. **[Coding Gopher — 40% OFF](https://codinggopher.com/?ref=javarevisited)**
 Why join: Fast-paced, visual courses on system design and AI engineering.
+
+### 28. **[HOL Guard — 30% OFF](https://hol.org/guard)**
+Why join: HOL Guard is a firewall for any AI agent. It checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Get 30% off with code PROTECT-YOUR-AGENT.
 
 
 ---
