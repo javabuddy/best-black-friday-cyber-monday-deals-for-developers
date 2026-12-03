@@ -33,6 +33,7 @@ A curated list of the best learning platforms, developer tools, interview prep r
 | Java & JVM | Java Specialists Superpack (Code: `BLACK-FRIDAY-25`) | Special Offer | [Java Specialists](https://javaspecialists.teachable.com/p/superpack?affcode=92815_johrd7r8) |
 | AI Interview Prep | Bugfree.ai | 25% OFF | [Bugfree.ai](https://www.bugfree.ai/?via=javarevisited) |
 | AI Productivity | Fenzo.ai | Special Offer | [Fenzo.ai](https://fenzo.ai/?ref=YdO7) |
+| AI Productivity | Taskade (code `CYBER`) | 30% OFF first invoice on yearly plans | [Taskade](https://www.taskade.com/pricing) |
 | Tech Books & Courses | ExpertEdge by Packt | 50% OFF | [ExpertEdge](https://www.expertedge.org/?utm_source=javarevisited&utm_medium=blog) |
 | SaaS & Referral Tools | FirstPromoter | 50% OFF | [FirstPromoter](https://firstpromoter.com/?fpr=9riekb) |
 | Software Architecture | Top Developer Academy (iSAQB® CPSA-F) | 20% OFF | [Top Developer Academy](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited) |
@@ -125,6 +126,9 @@ Why join: End-to-end AI engineering curriculum covering LLMs, RAG, fine-tuning, 
 
 ### 27. **[Coding Gopher — 40% OFF](https://codinggopher.com/?ref=javarevisited)**
 Why join: Fast-paced, visual courses on system design and AI engineering.
+
+### 28. **[Taskade — 30% OFF with code `CYBER`](https://www.taskade.com/pricing)**
+Why join: Taskade Genesis turns one prompt into a hosted app. Taskade EVE runs agents and automations in one workspace. Code **CYBER** is 30% off the first invoice on a yearly plan for new subscribers (Max monthly qualifies; monthly Starter, Pro, and Business do not; not Enterprise or one-time licenses). Pro is $10/mo billed yearly ($120) before the code. Ends December 31, 2026, 11:59 PM Pacific. Type CYBER on the payment page at checkout.
 
 
 ---
